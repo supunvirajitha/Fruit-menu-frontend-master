@@ -56,7 +56,7 @@ const pizzas: PizzaProduct[] = [
     id: "pineapple",
     name: "Pineapple",
     category: "Supreme",
-    imageUrl: "https://www.jiomart.com/images/product/original/590001250/pineapple-1-piece-approx-750-g-1200-g-product-images-o590001250-p590001250-0-202410011654.jpg?im=Resize=(420,420)",
+    imageUrl: "https://www.google.com/search?q=pineapple+https+encrypted+tbn0+gstatic+com+images&oq=Pineapple+https%3A%2F%2Fencrypted-tbn0.gstatic.com&gs_lcrp=EgZjaHJvbWUqBwgDECEYnwUyBggAEEUYOTIHCAEQIRifBTIHCAIQIRifBTIHCAMQIRifBdIBCDg5NjJqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8#sv=CAMSZxowKg5YV0NIX2ZKekxHRUZqTTIOWFdDSF9mSnpMR0VGak06DlBXTG9kRU0xLTZkc2hNIAQqLwobX01WTkxhb3piQ09tYzQtRVBvYzJfc1FzXzUyEg5YV0NIX2ZKekxHRUZqTRgAMAEYByDb5pTtD0oIEAEYASABKAE",
     description: "Tropical fruit with bold flavor",
     basePrice: 160,
   },
