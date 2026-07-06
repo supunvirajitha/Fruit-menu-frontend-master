@@ -26,7 +26,7 @@ export default function MenuPage() {
           gutterBottom
           color="primary"
         >
-          🍕 Our Fruit Menu
+          Our Fruit Menu
         </Typography>
 
         {/* Category Tabs */}
